@@ -1,0 +1,7 @@
+# Never commit deployment credentials or generated runtime data
+*.log
+*.bak
+.env
+config.json
+credentials*
+secrets*
